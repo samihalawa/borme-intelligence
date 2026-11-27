@@ -40,12 +40,269 @@
   "license": "MIT",
   "name": "borme-intelligence",
   "skills": "./skills",
-  "version": "0.6.6",
+  "version": "0.6.7",
   "homepage": "https://aiplugins.megawebs.com/plugins/borme-intelligence",
   "extensions": {
     "com.openai": {
       "review": {
         "demo_recording_url": "https://github.com/samihalawa/spain-assistant-mcp-apps/releases/download/v0.6.1/spain-hosted-demo.mp4"
+      },
+      "publication": {
+        "translations": {
+          "am": {
+            "subtitle": "የስፔን ኩባንያዎች እና BORME",
+            "description": "በስፔን ውስጥ የታተሙ የኩባንያ ለውጦችን ከዋናው የBORME ማስታወቂያዎች ጋር ይፈትሹ። በኩባንያ ስም፣ በክፍለ ሀገር እና እስከ ሰባት ቀናት ባለው ጊዜ ውስጥ ይፈልጉ። ሲኖሩ የኩባንያ ምዝገባዎችን፣ የዳይሬክተሮች ሹመትና መልቀቅን፣ የካፒታል ወይም የመመዝገቢያ አድራሻ ለውጦችን፣ እርማቶችን እና መፍረሶችን ይገምግሙ። የህትመት ቀኖችን፣ የሚገኙ የምዝገባ ዝርዝሮችን፣ አገናኞችን እና ሽፋንን ያግኙ። ይህ ፍለጋ ዓመታዊ ሂሳቦችን፣ የሂሳብ ሚዛኖችን፣ ገቢን፣ የብድር ነጥቦችን፣ የመዝገብ ሰርተፊኬቶችን ወይም ሙሉ የኩባንያ ታሪክን አይሰጥም።"
+          },
+          "ar": {
+            "subtitle": "شركات إسبانيا وإعلانات BORME",
+            "description": "تحقق من تغييرات الشركات المنشورة في إسبانيا مع إعلانات BORME الأصلية. ابحث باسم الشركة والمقاطعة وفترة تصل إلى سبعة أيام. راجع عمليات التأسيس وتعيين المديرين واستقالتهم وتعديلات رأس المال أو المقر المسجل والتصحيحات والتصفيات عند توفرها. احصل على تسلسل زمني موجز يتضمن تواريخ النشر وتفاصيل التسجيل المتاحة والروابط ونطاق التغطية. لا يوفر هذا البحث الحسابات السنوية أو الميزانيات العمومية أو الإيرادات أو التصنيفات الائتمانية أو شهادات السجل التجاري أو التاريخ الكامل للشركة."
+          },
+          "bg-BG": {
+            "subtitle": "Испански фирми и BORME",
+            "description": "Проверете публикуваните промени на компании в Испания с оригиналните обявления в BORME. Търсете по име на дружество, провинция и период до седем дни. Преглеждайте учредявания, назначения и оставки на директори, промени в капитала или седалището, поправки и прекратявания, когато са налични. Получете кратка хронология с дати на публикуване, налични регистрационни данни, връзки и обхват. Тази справка не предоставя годишни отчети, баланси, приходи, кредитни рейтинги, удостоверения от регистъра или пълна история на компанията."
+          },
+          "bn-BD": {
+            "subtitle": "স্পেনের কোম্পানি ও BORME",
+            "description": "মূল BORME বিজ্ঞপ্তিসহ স্পেনে প্রকাশিত কোম্পানির পরিবর্তনগুলো যাচাই করুন। কোম্পানির নাম, প্রদেশ এবং সর্বোচ্চ সাত দিনের সময়সীমা দিয়ে অনুসন্ধান করুন। প্রযোজ্য ক্ষেত্রে নিবন্ধন, পরিচালক নিয়োগ ও পদত্যাগ, মূলধন বা নিবন্ধিত ঠিকানার পরিবর্তন, সংশোধন এবং বিলুপ্তি পর্যালোচনা করুন। প্রকাশের তারিখ, প্রাপ্ত নিবন্ধন তথ্য, লিংক এবং কাভারেজসহ সংক্ষিপ্ত কালানুক্রমিক বিবরণ পান। এই অনুসন্ধানে বার্ষিক হিসাব, ব্যালেন্স শিট, আয়, ক্রেডিট স্কোর, রেজিস্ট্রি সনদ বা কোম্পানির সম্পূর্ণ ইতিহাস পাওয়া যায় না।"
+          },
+          "bs-BA": {
+            "subtitle": "Španske firme i BORME",
+            "description": "Provjerite objavljene promjene kompanija u Španiji uz originalna obavještenja iz BORME-a. Pretražujte po nazivu firme, pokrajini i periodu do sedam dana. Pregledajte osnivanja, imenovanja i ostavke direktora, promjene kapitala ili sjedišta, ispravke i likvidacije kada su prisutne. Dobijte sažetu hronologiju s datumima objave, dostupnim podacima o registraciji, linkovima i obuhvatom. Ova provjera ne pruža godišnje finansijske izvještaje, bilanse, prihode, kreditne ocjene, izvatke iz registra niti kompletnu historiju kompanije."
+          },
+          "ca-ES": {
+            "subtitle": "Empreses i canvis a Espanya",
+            "description": "Consulta els canvis publicats d'empreses a Espanya amb els anuncis originals del BORME. Cerca per nom de societat, província i un període de fins a set dies. Revisa constitucions, nomenaments i cessaments de directius, canvis de capital o domicili social, correccions i dissolucions quan constin. Rep una cronologia concisa amb dates de publicació, dades registrals disponibles, enllaços i cobertura. Aquesta consulta no proporciona comptes anuals, balanços, ingressos, puntuacions de solvència, certificats registrals ni l'historial complet de l'empresa."
+          },
+          "cs-CZ": {
+            "subtitle": "Španělské firmy a BORME",
+            "description": "Zkontrolujte zveřejněné změny společností ve Španělsku spolu s původními oznámeními v BORME. Hledejte podle názvu firmy, provincie a období až sedmi dnů. Prohlédněte si zakládání, jmenování a odstoupení jednatelů, změny kapitálu či sídla, opravy a zrušení, pokud jsou uvedeny. Získejte stručnou chronologii s daty zveřejnění, dostupnými údaji z rejstříku, odkazy a pokrytím. Tento přehled neposkytuje účetní závěrky, rozvahy, tržby, úvěrové skóre, výpisy z rejstříku ani úplnou historii firmy."
+          },
+          "da-DK": {
+            "subtitle": "Spanske selskaber og BORME",
+            "description": "Tjek offentliggjorte selskabsændringer i Spanien med de originale BORME-bekendtgørelser. Søg på selskabsnavn, provins og en periode på op til syv dage. Gennemgå stiftelser, udnævnelser og fratrædelser af direktører, ændringer i kapital eller hjemsted, rettelser og opløsninger, når de foreligger. Få en kort kronologi med offentliggørelsesdatoer, tilgængelige registreringsoplysninger, links og dækning. Opslaget leverer ikke årsregnskaber, balancer, omsætning, kreditvurderinger, registerattester eller en fuldstændig selskabshistorik."
+          },
+          "de-DE": {
+            "subtitle": "Spanische Firmen & BORME",
+            "description": "Prüfen Sie veröffentlichte Unternehmensänderungen in Spanien anhand der originalen BORME-Mitteilungen. Suchen Sie nach Firmenname, Provinz und einem Zeitraum von bis zu sieben Tagen. Sehen Sie Gründungen, Bestellungen und Rücktritte von Geschäftsführern, Kapital- oder Sitzänderungen, Berichtigungen und Auflösungen ein, sofern vorhanden. Sie erhalten eine knappe Chronologie mit Veröffentlichungsdaten, verfügbaren Registerangaben, Links und Abdeckung. Diese Abfrage liefert keine Jahresabschlüsse, Bilanzen, Umsätze, Bonitätsbewertungen, Registerauszüge oder vollständige Firmenhistorien."
+          },
+          "el-GR": {
+            "subtitle": "Ισπανικές εταιρείες & BORME",
+            "description": "Ελέγξτε δημοσιευμένες εταιρικές μεταβολές στην Ισπανία με τις πρωτότυπες ανακοινώσεις του BORME. Αναζητήστε κατά επωνυμία, επαρχία και περίοδο έως επτά ημερών. Εξετάστε συστάσεις, διορισμούς και παραιτήσεις στελεχών, μεταβολές κεφαλαίου ή έδρας, διορθώσεις και λύσεις, όταν υπάρχουν. Λάβετε συνοπτική χρονολόγηση με ημερομηνίες δημοσίευσης, διαθέσιμα στοιχεία μητρώου, συνδέσμους και κάλυψη. Η αναζήτηση δεν παρέχει ετήσιους λογαριασμούς, ισολογισμούς, έσοδα, πιστοληπτική αξιολόγηση, πιστοποιητικά μητρώου ή πλήρες ιστορικό."
+          },
+          "es-419": {
+            "subtitle": "Empresas y anuncios BORME",
+            "description": "Consulta cambios publicados de empresas en España con enlaces a los anuncios originales del BORME. Busca por nombre de sociedad, provincia y un periodo de hasta siete días. Revisa constituciones, nombramientos, ceses, cambios de domicilio o capital, correcciones y disoluciones cuando consten. Obtén una cronología breve con fecha de publicación, datos registrales disponibles, enlaces y cobertura. Esta consulta no entrega cuentas anuales, balances, ingresos, puntajes de solvencia, certificados registrales ni el historial completo de la empresa."
+          },
+          "es-ES": {
+            "subtitle": "Empresas y cambios en España",
+            "description": "Datos y consultas de España. Consulta cambios publicados de empresas españolas con enlaces a los anuncios originales del Registro Mercantil. Busca por nombre de sociedad, provincia y un periodo de hasta siete días en el BORME. Revisa constituciones, nombramientos, ceses, cambios de domicilio o capital, correcciones y disoluciones cuando consten. Obtén fecha de publicación, datos registrales disponibles y ediciones revisadas. La consulta cubre anuncios publicados; no proporciona informes completos de empresa, cuentas anuales, balances, puntuaciones de solvencia ni certificados registrales."
+          },
+          "et-EE": {
+            "subtitle": "Hispaania ettevõtted ja BORME",
+            "description": "Kontrollige Hispaanias avaldatud ettevõtete muudatusi algsete BORME teadaannetega. Otsige ettevõtte nime, provintsi ja kuni seitsmepäevase perioodi järgi. Vaadake üle asutamised, juhatuse liikmete määramised ja tagasiastumised, kapitali või asukoha muudatused, parandused ja lõpetamised, kui need on olemas. Saate lühikese kronoloogia avaldamiskuupäevade, saadaolevate registriandmete, linkide ja katvusega. See päring ei anna majandusaasta aruandeid, bilansse, tulusid, krediidihinnanguid, registritõendeid ega täielikku ajalugu."
+          },
+          "fi-FI": {
+            "subtitle": "Espanjan yritykset ja BORME",
+            "description": "Tarkista Espanjassa julkaistut yritysmuutokset alkuperäisistä BORME-ilmoituksista. Hae yrityksen nimellä, maakunnalla ja enintään seitsemän päivän jaksolla. Tarkastele perustamisia, johtajien nimityksiä ja eroja, pääoman tai kotipaikan muutoksia, oikaisuja ja purkamisia, kun niitä esiintyy. Saat tiiviin aikajanan julkaisupäivineen, saatavilla olevine rekisteritietoineen, linkkeineen ja kattavuuksineen. Tämä haku ei tarjoa tilinpäätöksiä, taseita, liikevaihtoa, luottoluokituksia, rekisteriotteita eikä täydellistä yrityshistoriaa."
+          },
+          "fr-CA": {
+            "subtitle": "Entreprises d'Espagne & BORME",
+            "description": "Consultez les modifications d'entreprises publiées en Espagne avec les annonces originales du BORME. Recherchez par nom de société, province et période allant jusqu'à sept jours. Examinez les constitutions, nominations et démissions de dirigeants, changements de capital ou de siège social, rectifications et dissolutions le cas échéant. Obtenez une chronologie concise avec dates de publication, données d'enregistrement disponibles, liens et couverture. Cette recherche ne fournit pas d'états financiers annuels, bilans, revenus, cotes de crédit ni certificats de registre."
+          },
+          "fr-FR": {
+            "subtitle": "Entreprises d'Espagne & BORME",
+            "description": "Consultez les modifications d'entreprises publiées en Espagne avec les annonces originales du BORME. Recherchez par nom de société, province et période de sept jours maximum. Examinez les constitutions, nominations et démissions de dirigeants, changements de capital ou de siège social, rectifications et dissolutions lorsqu'ils figurent au bulletin. Obtenez une chronologie concise avec dates de publication, données d'immatriculation disponibles, liens et couverture. Cette requête ne fournit ni comptes annuels, ni bilans, ni chiffre d'affaires, ni notes de solvabilité, ni extraits de registre."
+          },
+          "gu-IN": {
+            "subtitle": "સ્પેનની કંપનીઓ અને BORME",
+            "description": "મૂળ BORME સૂચનાઓ સાથે સ્પેનમાં પ્રકાશિત કંપનીના ફેરફારો તપાસો. કંપનીનું નામ, પ્રાંત અને સાત દિવસ સુધીના સમયગાળા મુજબ શોધો. ઉપલબ્ધ હોય ત્યારે સ્થાપના, ડિરેક્ટરની નિમણૂક અને રાજીનામાં, મૂડી કે નોંધાયેલા સરનામાના ફેરફાર, સુધારા અને વિસર્જનની સમીક્ષા કરો. પ્રકાશનની તારીખ, ઉપલબ્ધ નોંધણી વિગતો, લિંક્સ અને કવરેજ સાથે સંક્ષિપ્ત સમયરેખા મેળવો. આ શોધ વાર્ષિક હિસાબો, બેલેન્સ શીટ, આવક, ક્રેડિટ સ્કોર, રજિસ્ટ્રી પ્રમાણપત્રો કે સંપૂર્ણ ઇતિહાસ આપતી નથી."
+          },
+          "hi-IN": {
+            "subtitle": "स्पेन की कंपनियाँ और BORME",
+            "description": "मूल BORME सूचनाओं के साथ स्पेन में प्रकाशित कंपनी परिवर्तनों की जाँच करें। कंपनी के नाम, प्रांत और सात दिनों तक की अवधि के आधार पर खोजें। उपलब्ध होने पर निगमन, निदेशकों की नियुक्ति व इस्तीफे, पूंजी या पंजीकृत पते में बदलाव, सुधार और विघटन की समीक्षा करें। प्रकाशन तिथियों, उपलब्ध पंजीकरण विवरण, लिंक और कवरेज के साथ संक्षिप्त कालक्रम प्राप्त करें। यह खोज वार्षिक खाते, बैलेंस शीट, राजस्व, क्रेडिट स्कोर, रजिस्ट्री प्रमाणपत्र या कंपनी का पूरा इतिहास प्रदान नहीं करती है।"
+          },
+          "hr-HR": {
+            "subtitle": "Španjolske tvrtke i BORME",
+            "description": "Provjerite objavljene promjene trgovačkih društava u Španjolskoj uz izvorne objave iz BORME-a. Pretražujte prema nazivu tvrtke, pokrajini i razdoblju do sedam dana. Pregledajte osnivanja, imenovanja i ostavke direktora, promjene temeljnog kapitala ili sjedišta, ispravke i likvidacije ako postoje. Dobijte sažetu kronologiju s datumima objave, dostupnim podacima iz registra, poveznicama i obuhvatom. Ovaj uvid ne pruža godišnja izvješća, bilance, prihode, kreditne ocjene, izvatke iz registra ni cjelovitu povijest društva."
+          },
+          "hu-HU": {
+            "subtitle": "Spanyol cégek és BORME",
+            "description": "Ellenőrizze a Spanyolországban közzétett cégváltozásokat az eredeti BORME-közlemények alapján. Keressen cégnév, tartomány és legfeljebb hétnapos időszak szerint. Tekintse át az alapításokat, vezetői kinevezéseket és lemondásokat, tőke- vagy székhelyváltozásokat, helyesbítéseket és megszűnéseket, ha szerepelnek. Rövid kronológiát kap a közzétételi dátumokkal, elérhető cégjegyzéki adatokkal, linkekkel és lefedettséggel. A lekérdezés nem ad éves beszámolót, mérleget, bevételt, hitelminősítést, cégkivonatot vagy teljes cégtörténetet."
+          },
+          "hy-AM": {
+            "subtitle": "Իսպանիայի ընկերություններ",
+            "description": "Ստուգեք Իսպանիայում հրապարակված ընկերությունների փոփոխությունները BORME-ի բնօրինակ ծանուցումներով։ Որոնեք ընկերության անվանումով, նահանգով և մինչև յոթ օր ժամանակահատվածով։ Դիտեք հիմնադրումները, տնօրենների նշանակումներն ու հրաժարականները, կապիտալի կամ գրանցման հասցեի փոփոխությունները, ուղղումները և լուծարումները, երբ առկա են։ Ստացեք հակիրճ ժամանակագրություն՝ հրապարակման ամսաթվերով, հասանելի գրանցման տվյալներով, հղումներով և ընդգրկմամբ։ Այս որոնումը չի տրամադրում տարեկան հաշվետվություններ, հաշվեկշիռներ, եկամուտ, վարկային գնահատական կամ ամբողջական պատմություն։"
+          },
+          "id-ID": {
+            "subtitle": "Perusahaan Spanyol & BORME",
+            "description": "Periksa perubahan perusahaan yang dipublikasikan di Spanyol beserta pengumuman asli BORME. Cari berdasarkan nama perusahaan, provinsi, dan periode hingga tujuh hari. Tinjau pendirian, pengangkatan dan pengunduran diri direksi, perubahan modal atau alamat terdaftar, koreksi, dan pembubaran bila ada. Dapatkan kronologi ringkas berisi tanggal terbit, rincian pendaftaran yang tersedia, tautan, dan cakupan. Pencarian ini tidak menyediakan laporan tahunan, neraca, pendapatan, skor kredit, sertifikat registri, atau riwayat lengkap perusahaan."
+          },
+          "is-IS": {
+            "subtitle": "Spænsk fyrirtæki og BORME",
+            "description": "Skoðaðu birtar breytingar á fyrirtækjum á Spáni með upprunalegum BORME-tilkynningum. Leitaðu eftir nafni fyrirtækis, héraði og tímabili allt að sjö dögum. Farðu yfir stofnanir, skipanir og afsagnir stjórnenda, breytingar á hlutafé eða skráðu heimilisfangi, leiðréttingar og slit þegar þau birtast. Fáðu stutta tímalínu með birtingardögum, tiltækum skráningarupplýsingum, tenglum og umfangi. Þessi uppfletting veitir ekki ársreikninga, efnahagsreikninga, tekjur, lánshæfismat, skráningarvottorð eða heildarsögu fyrirtækis."
+          },
+          "it-IT": {
+            "subtitle": "Aziende spagnole e BORME",
+            "description": "Verifica le modifiche societarie pubblicate in Spagna con gli avvisi originali del BORME. Cerca per nome della società, provincia e un periodo fino a sette giorni. Esamina costituzioni, nomine e dimissioni di amministratori, variazioni di capitale o sede legale, rettifiche e scioglimenti quando presenti. Ottieni una cronologia sintetica con date di pubblicazione, dati camerali disponibili, link e copertura. Questa ricerca non fornisce bilanci annuali, stati patrimoniali, ricavi, rating creditizi, certificati del registro né lo storico completo."
+          },
+          "ja-JP": {
+            "subtitle": "スペイン企業・BORME登記公告",
+            "description": "スペインの商業登記官報（BORME）の原文公告をもとに、公表された企業変更事項を確認します。企業名、県、最大7日間の期間で検索し、設立、役員の就任・退任、資本金や登記住所の変更、訂正、解散の有無を確認できます。公開日、入手可能な登記情報、公式リンク、確認範囲を簡潔な時系列で返します。なお、年次決算書、貸借対照表、売上高、信用スコア、登記証明書、企業の全履歴は提供しません。"
+          },
+          "ka-GE": {
+            "subtitle": "ესპანური ფირმები და BORME",
+            "description": "შეამოწმეთ ესპანეთში გამოქვეყნებული კომპანიების ცვლილებები BORME-ს ორიგინალურ შეტყობინებებთან ერთად. მოძებნეთ კომპანიის სახელით, პროვინციით და შვიდ დღემდე პერიოდით. იხილეთ დაფუძნება, დირექტორების დანიშვნა და გადადგომა, კაპიტალის ან იურიდიული მისამართის ცვლილება, შესწორებები და ლიკვიდაციები, თუ არსებობს. მიიღეთ მოკლე ქრონოლოგია გამოქვეყნების თარიღებით, რეგისტრაციის ხელმისაწვდომი დეტალებით, ბმულებითა და მოცვით. ძიება არ იძლევა წლიურ ანგარიშებს, ბალანსს, შემოსავალს, საკრედიტო ქულას ან რეესტრის მოწმობას."
+          },
+          "kk": {
+            "subtitle": "Испания компаниялары, BORME",
+            "description": "Испанияда жарияланған компания өзгерістерін түпнұсқа BORME хабарламалары арқылы тексеріңіз. Компания атауы, провинция және жеті күнге дейінгі кезең бойынша іздеңіз. Құрылу, директорларды тағайындау мен босату, капитал немесе тіркелген мекенжай өзгерістерін, түзетулер мен таратылуларды бар болса қараңыз. Жариялану күндері, қолжетімді тіркеу деректері, сілтемелер және қамту туралы қысқаша хронология алыңыз. Бұл іздеу жылдық есептерді, баланстарды, кірісті, несие рейтингін, тіркеу куәліктерін немесе толық тарихты бермейді."
+          },
+          "kn-IN": {
+            "subtitle": "ಸ್ಪೇನ್ ಕಂಪನಿಗಳು ಮತ್ತು BORME",
+            "description": "ಮೂಲ BORME ಪ್ರಕಟಣೆಗಳೊಂದಿಗೆ ಸ್ಪೇನ್‌ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಕಂಪನಿ ಬದಲಾವಣೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ. ಕಂಪನಿಯ ಹೆಸರು, ಪ್ರಾಂತ್ಯ ಮತ್ತು ಏಳು ದಿನಗಳವರೆಗಿನ ಅವಧಿಯ ಮೂಲಕ ಹುಡುಕಿ. ಲಭ್ಯವಿದ್ದಾಗ ಸ್ಥಾಪನೆ, ನಿರ್ದೇಶಕರ ನೇಮಕಾತಿ ಮತ್ತು ರಾಜೀನಾಮೆ, ಬಂಡವಾಳ ಅಥವಾ ನೋಂದಾಯಿತ ವಿಳಾಸದ ಬದಲಾವಣೆ, ತಿದ್ದುಪಡಿ ಮತ್ತು ವಿಸರ್ಜನೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ. ಪ್ರಕಟಣೆ ದಿನಾಂಕ, ಲಭ್ಯವಿರುವ ನೋಂದಣಿ ವಿವರ, ಲಿಂಕ್‌ಗಳು ಮತ್ತು ವ್ಯಾಪ್ತಿಯೊಂದಿಗೆ ಸಂಕ್ಷಿಪ್ತ ಕಾಲಾನುಕ್ರಮವನ್ನು ಪಡೆಯಿರಿ. ಈ ಹುಡುಕಾಟವು ವಾರ್ಷಿಕ ಖಾತೆ, ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್, ಆದಾಯ, ಕ್ರೆಡಿಟ್ ಸ್ಕೋರ್, ನೋಂದಣಿ ಪ್ರಮಾಣಪತ್ರ ಅಥವಾ ಸಂಪೂರ್ಣ ಇತಿಹಾಸವನ್ನು ನೀಡುವುದಿಲ್ಲ."
+          },
+          "ko-KR": {
+            "subtitle": "스페인 기업 및 BORME 공고",
+            "description": "스페인 상업등기공보(BORME) 원문 공고를 바탕으로 공개된 기업 변동 사항을 확인하세요. 기업명, 주(province), 최대 7일 기간으로 검색하여 설립, 임원 선임 및 사임, 자본금이나 본점 주소 변경, 정정, 해산 여부를 검토할 수 있습니다. 공고일, 제공되는 등기 정보, 공식 링크 및 조회 범위를 간결한 연대순으로 제공합니다. 연차 재무제표, 대차대조표, 매출, 신용점수, 등기부등본 또는 전체 기업 이력은 제공하지 않습니다."
+          },
+          "lt-LT": {
+            "subtitle": "Ispanijos įmonės ir BORME",
+            "description": "Patikrinkite Ispanijoje paskelbtus įmonių pakeitimus kartu su originaliais BORME pranešimais. Ieškokite pagal įmonės pavadinimą, provinciją ir iki septynių dienų laikotarpį. Peržiūrėkite steigimus, direktorių paskyrimus ir atsistatydinimus, kapitalo ar buveinės adreso pakeitimus, taisymus ir likvidavimus, kai jie paskelbti. Gaukite glaustą chronologiją su paskelbimo datomis, turimais registro duomenimis, nuorodomis ir aprėptimi. Ši paieška neteikia metinių ataskaitų, balansų, pajamų, kredito reitingų, registro pažymų ar visos įmonės istorijos."
+          },
+          "lv-LV": {
+            "subtitle": "Spānijas uzņēmumi un BORME",
+            "description": "Pārbaudiet Spānijā publicētās uzņēmumu izmaiņas ar oriģinālajiem BORME paziņojumiem. Meklējiet pēc uzņēmuma nosaukuma, provinces un līdz septiņu dienu perioda. Pārskatiet dibināšanas, direktoru iecelšanas un atkāpšanās, kapitāla vai juridiskās adreses maiņas, labojumus un likvidācijas, ja tādas ir. Saņemiet īsu hronoloģiju ar publicēšanas datumiem, pieejamajiem reģistra datiem, saitēm un tvērumu. Šī pārbaude nesniedz gada pārskatus, bilances, ieņēmumus, kredītreitingus, reģistra izziņas vai pilnu uzņēmuma vēsturi."
+          },
+          "mk-MK": {
+            "subtitle": "Шпански фирми и BORME",
+            "description": "Проверете ги објавените промени на компании во Шпанија со оригиналните огласи од BORME. Пребарувајте по име на фирма, провинција и период до седум дена. Прегледајте основања, именувања и оставки на директори, промени на капитал или седиште, исправки и ликвидации кога се присутни. Добијте кратка хронологија со датуми на објава, достапни податоци од регистарот, линкови и опфат. Ова пребарување не дава годишни сметки, биланси, приходи, кредитен рејтинг, потврди од регистар или целосна историја."
+          },
+          "ml-IN": {
+            "subtitle": "സ്പെയിൻ കമ്പനികളും BORME",
+            "description": "യഥാർത്ഥ BORME അറിയിപ്പുകൾക്കൊപ്പം സ്പെയിനിൽ പ്രസിദ്ധീകരിച്ച കമ്പനി മാറ്റങ്ങൾ പരിശോധിക്കുക. കമ്പനിയുടെ പേര്, പ്രവിശ്യ, പരമാവധി ഏഴ് ദിവസത്തെ കാലയളവ് എന്നിവ പ്രകാരം തിരയുക. ലഭ്യമാണെങ്കിൽ സ്ഥാപനം, ഡയറക്ടർ നിയമനങ്ങളും രാജികളും, മൂലധനമോ രജിസ്റ്റർ ചെയ്ത വിലാസമോ മാറ്റൽ, തിരുത്തലുകൾ, പിരിച്ചുവിടലുകൾ എന്നിവ അവലോകനം ചെയ്യുക. പ്രസിദ്ധീകരണ തീയതി, ലഭ്യമായ രജിസ്ട്രേഷൻ വിവരങ്ങൾ, ലിങ്കുകൾ, കവറേജ് എന്നിവയടങ്ങിയ സംക്ഷിപ്ത വിവരം ലഭിക്കും. വാർഷിക കണക്കുകൾ, ബാലൻസ് ഷീറ്റ്, വരുമാനം, ക്രെഡിറ്റ് സ്കോർ, രജിസ്ട്രി സർട്ടിഫിക്കറ്റ് എന്നിവ ഇതിൽ ലഭിക്കില്ല."
+          },
+          "mn-MN": {
+            "subtitle": "Испани компани ба BORME",
+            "description": "Испанид нийтлэгдсэн компанийн өөрчлөлтийг BORME-ийн эх мэдэгдлээр шалгана уу. Компанийн нэр, муж болон долоо хүртэлх хоногийн хугацаагаар хайна уу. Байгууллага үүсгэн байгуулалт, захирлын томилгоо ба огцрол, хөрөнгө эсвэл бүртгэлийн хаягийн өөрчлөлт, залруулга, татан буулгалтыг байгаа үед нь хянана уу. Нийтэлсэн огноо, бүртгэлийн боломжит мэдээлэл, холбоос, хамрах хүрээ бүхий товч дарааллыг авна уу. Энэ хайлт нь жилийн тайлан, баланс, орлого, зээлийн оноо, бүртгэлийн гэрчилгээ эсвэл бүрэн түүхийг өгөхгүй."
+          },
+          "mr-IN": {
+            "subtitle": "स्पॅनिश कंपन्या आणि BORME",
+            "description": "मूळ BORME सूचनांसह स्पेनमधील प्रकाशित कंपनी बदल तपासा. कंपनीचे नाव, प्रांत आणि सात दिवसांपर्यंतच्या कालावधीनुसार शोधा. उपलब्ध असल्यास स्थापना, संचालक नेमणूक व राजीनामे, भांडवल किंवा नोंदणीकृत पत्त्यातील बदल, दुरुस्त्या आणि विसर्जन यांचे पुनरावलोकन करा. प्रकाशन तारखा, उपलब्ध नोंदणी तपशील, दुवे आणि व्याप्तीसह संक्षिप्त कालक्रम मिळवा. या शोधातून वार्षिक हिशेब, ताळेबंद, महसूल, क्रेडिट स्कोअर, नोंदणी प्रमाणपत्रे किंवा कंपनीचा संपूर्ण इतिहास मिळत नाही."
+          },
+          "ms-MY": {
+            "subtitle": "Syarikat Sepanyol & BORME",
+            "description": "Semak perubahan syarikat yang diterbitkan di Sepanyol berserta notis asal BORME. Cari mengikut nama syarikat, wilayah dan tempoh sehingga tujuh hari. Semak penubuhan, pelantikan dan peletakan jawatan pengarah, perubahan modal atau alamat berdaftar, pembetulan serta pembubaran jika ada. Dapatkan kronologi ringkas dengan tarikh terbitan, butiran pendaftaran tersedia, pautan dan liputan. Carian ini tidak menyediakan akaun tahunan, kunci kira-kira, hasil, skor kredit, sijil pendaftaran atau sejarah penuh syarikat."
+          },
+          "my-MM": {
+            "subtitle": "စပိန်ကုမ္ပဏီများနှင့် BORME",
+            "description": "မူရင်း BORME ကြေညာချက်များဖြင့် စပိန်နိုင်ငံတွင် ထုတ်ပြန်ထားသော ကုမ္ပဏီအပြောင်းအလဲများကို စစ်ဆေးပါ။ ကုမ္ပဏီအမည်၊ ပြည်နယ်နှင့် ၇ ရက်အထိ ကာလဖြင့် ရှာဖွေပါ။ ရှိပါက ကုမ္ပဏီတည်ထောင်မှု၊ ဒါရိုက်တာခန့်အပ်မှုနှင့် နုတ်ထွက်မှု၊ မတည်ငွေ သို့မဟုတ် မှတ်ပုံတင်လိပ်စာ ပြောင်းလဲမှု၊ ပြင်ဆင်ချက်နှင့် ဖျက်သိမ်းမှုများကို စိစစ်ပါ။ ထုတ်ပြန်သည့်ရက်စွဲ၊ ရရှိနိုင်သော မှတ်ပုံတင်အချက်အလက်၊ လင့်ခ်များနှင့် လွှမ်းခြုံမှုပါ အကျဉ်းချုပ်ကို ရယူပါ။ နှစ်ချုပ်စာရင်း၊ ဝင်ငွေ၊ ခရက်ဒစ်ရမှတ် သို့မဟုတ် မှတ်ပုံတင်လက်မှတ်များ မပါဝင်ပါ။"
+          },
+          "nb-NO": {
+            "subtitle": "Spanske selskaper og BORME",
+            "description": "Kontroller kunngjorte selskapsendringer i Spania med de originale BORME-kunngjøringene. Søk på selskapsnavn, provins og en periode på opptil sju dager. Gå gjennom stiftelser, utnevnelser og fratredener av styremedlemmer eller ledere, endringer i kapital eller forretningsadresse, rettelser og oppløsninger der det finnes. Få en kort kronologi med kunngjøringsdatoer, tilgjengelige registerdetaljer, lenker og dekning. Oppslaget gir ikke årsregnskap, balanser, omsetning, kredittvurderinger, registerattester eller full selskapshistorikk."
+          },
+          "nl-NL": {
+            "subtitle": "Spaanse bedrijven en BORME",
+            "description": "Controleer gepubliceerde bedrijfswijzigingen in Spanje met de originele BORME-publicaties. Zoek op bedrijfsnaam, provincie en een periode van maximaal zeven dagen. Bekijk oprichtingen, benoemingen en aftredens van bestuurders, wijzigingen in kapitaal of statutaire zetel, correcties en ontbindingen indien aanwezig. Ontvang een beknopte chronologie met publicatiedata, beschikbare registergegevens, links en dekking. Deze raadpleging levert geen jaarrekeningen, balansen, omzet, kredietscores, registeruittreksels of volledige bedrijfshistorie op."
+          },
+          "pa": {
+            "subtitle": "ਸਪੇਨ ਦੀਆਂ ਕੰਪਨੀਆਂ ਤੇ BORME",
+            "description": "ਅਸਲ BORME ਨੋਟਿਸਾਂ ਨਾਲ ਸਪੇਨ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ਿਤ ਕੰਪਨੀ ਤਬਦੀਲੀਆਂ ਦੀ ਜਾਂਚ ਕਰੋ। ਕੰਪਨੀ ਦੇ ਨਾਮ, ਸੂਬੇ ਅਤੇ ਸੱਤ ਦਿਨਾਂ ਤੱਕ ਦੀ ਮਿਆਦ ਅਨੁਸਾਰ ਖੋਜੋ। ਉਪਲਬਧ ਹੋਣ 'ਤੇ ਸਥਾਪਨਾ, ਡਾਇਰੈਕਟਰ ਨਿਯੁਕਤੀਆਂ ਤੇ ਅਸਤੀਫ਼ੇ, ਪੂੰਜੀ ਜਾਂ ਰਜਿਸਟਰਡ ਪਤੇ ਵਿੱਚ ਤਬਦੀਲੀਆਂ, ਸੁਧਾਰ ਅਤੇ ਭੰਗ ਹੋਣ ਦੀ ਸਮੀਖਿਆ ਕਰੋ। ਪ੍ਰਕਾਸ਼ਨ ਤਾਰੀਖ਼ਾਂ, ਉਪਲਬਧ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਵੇਰਵੇ, ਲਿੰਕ ਅਤੇ ਕਵਰੇਜ ਸਮੇਤ ਸੰਖੇਪ ਵੇਰਵਾ ਪ੍ਰਾਪਤ ਕਰੋ। ਇਹ ਖੋਜ ਸਾਲਾਨਾ ਖਾਤੇ, ਬੈਲੇਂਸ ਸ਼ੀਟ, ਆਮਦਨ, ਕ੍ਰੈਡਿਟ ਸਕੋਰ, ਰਜਿਸਟਰੀ ਸਰਟੀਫਿਕੇਟ ਜਾਂ ਪੂਰਾ ਇਤਿਹਾਸ ਨਹੀਂ ਦਿੰਦੀ।"
+          },
+          "pl-PL": {
+            "subtitle": "Hiszpańskie firmy i BORME",
+            "description": "Sprawdzaj opublikowane zmiany w hiszpańskich spółkach wraz z oryginalnymi ogłoszeniami BORME. Wyszukuj według nazwy firmy, prowincji i okresu do siedmiu dni. Przeglądaj zawiązania spółek, powołania i rezygnacje członków zarządu, zmiany kapitału lub siedziby, sprostowania oraz rozwiązania, jeśli występują. Otrzymuj zwięzłą chronologię z datami publikacji, dostępnymi danymi rejestrowymi, linkami i zakresem sprawdzenia. Wyszukiwanie nie dostarcza sprawozdań rocznych, bilansów, przychodów, ocen kredytowych, odpisów z rejestru ani pełnej historii."
+          },
+          "pt-BR": {
+            "subtitle": "Empresas da Espanha e BORME",
+            "description": "Confira alterações societárias publicadas na Espanha com os anúncios originais do BORME. Pesquise por nome da empresa, província e período de até sete dias. Analise constituições, nomeações e renúncias de administradores, alterações de capital ou sede, retificações e dissoluções quando houver. Receba uma cronologia objetiva com datas de publicação, dados registrais disponíveis, links e cobertura. Esta consulta não fornece demonstrações anuais, balanços, faturamento, pontuação de crédito, certidões registrais nem o histórico completo da empresa."
+          },
+          "pt-PT": {
+            "subtitle": "Empresas de Espanha e BORME",
+            "description": "Consulte alterações societárias publicadas em Espanha com os anúncios originais do BORME. Pesquise por nome da sociedade, província e período até sete dias. Reveja constituições, nomeações e cessações de administradores, alterações de capital ou sede social, retificações e dissoluções quando existam. Obtenha uma cronologia concisa com datas de publicação, dados registrais disponíveis, ligações e cobertura. Esta consulta não fornece contas anuais, balanços, receitas, notações de crédito, certidões permanentes nem o historial completo da empresa."
+          },
+          "ro-RO": {
+            "subtitle": "Firme din Spania și BORME",
+            "description": "Verificați modificările publicate ale companiilor din Spania cu anunțurile originale din BORME. Căutați după denumirea firmei, provincie și o perioadă de până la șapte zile. Analizați înființări, numiri și demisii ale administratorilor, modificări de capital sau sediu social, rectificări și dizolvări, acolo unde există. Primiți o cronologie concisă cu datele publicării, detaliile de înregistrare disponibile, linkuri și acoperire. Această căutare nu oferă situații financiare anuale, bilanțuri, venituri, scoruri de credit, certificate de registru sau istoricul complet."
+          },
+          "ru-RU": {
+            "subtitle": "Компании Испании и BORME",
+            "description": "Проверяйте опубликованные изменения испанских компаний с оригинальными объявлениями BORME. Ищите по названию компании, провинции и периоду до семи дней. Просматривайте сведения об учреждении, назначениях и отставках руководителей, изменении капитала или юридического адреса, исправлениях и ликвидации при их наличии. Вы получите краткую хронологию с датами публикации, доступными данными реестра, ссылками и охватом. Поиск не предоставляет годовую отчётность, балансы, выручку, кредитный рейтинг, выписки или полную историю компании."
+          },
+          "sk-SK": {
+            "subtitle": "Španielske firmy a BORME",
+            "description": "Skontrolujte zverejnené zmeny spoločností v Španielsku s pôvodnými oznámeniami BORME. Hľadajte podľa názvu firmy, provincie a obdobia do siedmich dní. Prezrite si založenia, vymenovania a odstúpenia konateľov, zmeny imania alebo sídla, opravy a zrušenia, ak sú uvedené. Získajte stručnú chronológiu s dátumami zverejnenia, dostupnými údajmi z registra, odkazmi a pokrytím. Toto vyhľadávanie neposkytuje ročné účtovné závierky, súvahy, výnosy, úverové hodnotenia, výpisy z registra ani úplnú históriu."
+          },
+          "sl-SI": {
+            "subtitle": "Španska podjetja in BORME",
+            "description": "Preverite objavljene spremembe podjetij v Španiji z izvirnimi objavami BORME. Iščite po imenu podjetja, provinci in obdobju do sedmih dni. Preglejte ustanovitve, imenovanja in odstope direktorjev, spremembe kapitala ali sedeža, popravke ter prenehanja, kadar so objavljena. Prejmite kratko kronologijo z datumi objave, razpoložljivimi podatki iz registra, povezavami in obsegom. Ta poizvedba ne zagotavlja letnih poročil, bilanc, prihodkov, bonitetnih ocen, izpiskov iz registra ali celotne zgodovine podjetja."
+          },
+          "so-SO": {
+            "subtitle": "Shirkadaha Spain & BORME",
+            "description": "Hubi isbeddellada shirkadaha ee lagu daabacay Spain iyadoo la socda ogeysiisyada rasmiga ah ee BORME. Ku raadi magaca shirkadda, gobolka, iyo muddo ilaa toddoba maalmood ah. Eeg aasaaska, magacaabidda iyo is-casilaadda maamulayaasha, isbeddelka raasumaalka ama cinwaanka diiwaangashan, sixitaannada iyo kala-diridda marka ay jiraan. Hel taariikh kooban oo leh taariikhaha daabacaadda, faahfaahinta diiwaangelinta ee la heli karo, xiriiriyeyaasha iyo daboolista. Baaritaankani ma bixiyo xisaabaadka sanadlaha, miisaaniyadaha, dakhliga, dhibcaha deynta ama taariikhda buuxda."
+          },
+          "sq-AL": {
+            "subtitle": "Kompanitë spanjolle & BORME",
+            "description": "Kontrolloni ndryshimet e publikuara të kompanive në Spanjë me njoftimet origjinale të BORME. Kërkoni sipas emrit të kompanisë, provincës dhe një periudhe deri në shtatë ditë. Rishikoni themelimet, emërimet dhe dorëheqjet e drejtuesve, ndryshimet e kapitalit ose adresës së regjistruar, korrigjimet dhe shpërbërjet kur janë të pranishme. Merrni një kronologji të përmbledhur me datat e publikimit, të dhënat e disponueshme të regjistrit, lidhjet dhe mbulimin. Ky kërkim nuk ofron pasqyra vjetore, bilance, të ardhura, vlerësime krediti apo certifikata regjistri."
+          },
+          "sr-RS": {
+            "subtitle": "Шпанске фирме и BORME",
+            "description": "Проверите објављене промене компанија у Шпанији уз оригиналне објаве у BORME. Претражујте по називу фирме, провинцији и периоду до седам дана. Прегледајте оснивања, именовања и оставке директора, промене капитала или седишта, исправке и гашења када постоје. Добијте сажету хронологију са датумима објаве, доступним подацима из регистра, линковима и обухватом. Ова претрага не пружа годишње извештаје, билансе, приходе, кредитне оцене, изводе из регистра нити потпуну историју компаније."
+          },
+          "sv-SE": {
+            "subtitle": "Spanska företag och BORME",
+            "description": "Kontrollera offentliggjorda bolagsändringar i Spanien med de ursprungliga BORME-kungörelserna. Sök på företagsnamn, provins och en period på upp till sju dagar. Granska bildanden, utnämningar och avgångar i ledningen, ändringar av aktiekapital eller säte, rättelser och upplösningar när de förekommer. Få en kortfattad kronologi med publiceringsdatum, tillgängliga registreringsuppgifter, länkar och täckning. Sökningen ger inte årsredovisningar, balansräkningar, omsättning, kreditbetyg, registreringsbevis eller fullständig historik."
+          },
+          "sw-TZ": {
+            "subtitle": "Kampuni za Uhispania & BORME",
+            "description": "Angalia mabadiliko ya kampuni yaliyochapishwa nchini Uhispania pamoja na matangazo halisi ya BORME. Tafuta kwa jina la kampuni, mkoa na kipindi cha hadi siku saba. Kagua uanzishaji, uteuzi na kujiuzulu kwa wakurugenzi, mabadiliko ya mtaji au anwani iliyosajiliwa, marekebisho na kuvunjwa kunapopatikana. Pata mpangilio mfupi wa tarehe za uchapishaji, taarifa za usajili zilizopo, viungo na wigo. Uchunguzi huu hautoi hesabu za mwaka, mizania, mapato, alama za mkopo, vyeti vya usajili au historia kamili."
+          },
+          "ta-IN": {
+            "subtitle": "ஸ்பெயின் நிறுவனங்கள் & BORME",
+            "description": "அசல் BORME அறிவிப்புகளுடன் ஸ்பெயினில் வெளியிடப்பட்ட நிறுவன மாற்றங்களைச் சரிபார்க்கவும். நிறுவனத்தின் பெயர், மாகாணம் மற்றும் ஏழு நாட்கள் வரையிலான கால அளவு அடிப்படையில் தேடவும். கிடைக்கும்போது நிறுவனத் தொடக்கம், இயக்குநர் நியமனங்கள் மற்றும் ராஜினாமாக்கள், மூலதனம் அல்லது பதிவு முகவரி மாற்றங்கள், திருத்தங்கள் மற்றும் கலைப்புகளை மதிப்பாய்வு செய்யவும். வெளியீட்டுத் தேதிகள், கிடைக்கும் பதிவு விவரங்கள், இணைப்புகள் மற்றும் வரம்புடன் சுருக்கமான வரிசையைப் பெறுங்கள். இது ஆண்டுக் கணக்குகள், இருப்புநிலை, வருவாய், கடன் மதிப்பெண் அல்லது முழு வரலாற்றை வழங்காது."
+          },
+          "te-IN": {
+            "subtitle": "స్పెయిన్ కంపెనీలు & BORME",
+            "description": "అసలు BORME ప్రకటనలతో స్పెయిన్‌లో ప్రచురించబడిన కంపెనీ మార్పులను తనిఖీ చేయండి. కంపెనీ పేరు, ప్రావిన్స్ మరియు ఏడు రోజుల వరకు గల వ్యవధి ద్వారా శోధించండి. అందుబాటులో ఉన్నప్పుడు స్థాపనలు, డైరెక్టర్ నియామకాలు మరియు రాజీనామాలు, మూలధనం లేదా నమోదిత చిరునామా మార్పులు, సవరణలు మరియు రద్దులను సమీక్షించండి. ప్రచురణ తేదీలు, లభ్యమయ్యే రిజిస్ట్రేషన్ వివరాలు, లింక్‌లు మరియు కవరేజీతో సంక్షిప్త కాలక్రమాన్ని పొందండి. ఇది వార్షిక ఖాతాలు, బ్యాలెన్స్ షీట్లు, ఆదాయం, క్రెడిట్ స్కోర్లు లేదా రిజిస్ట్రీ సర్టిఫికెట్లను అందించదు."
+          },
+          "th-TH": {
+            "subtitle": "บริษัทสเปนและประกาศ BORME",
+            "description": "ตรวจสอบการเปลี่ยนแปลงของบริษัทที่เผยแพร่ในสเปนพร้อมประกาศต้นฉบับของ BORME ค้นหาตามชื่อบริษัท จังหวัด และช่วงเวลาสูงสุด 7 วัน ตรวจดูการจดทะเบียนจัดตั้ง การแต่งตั้งและลาออกของกรรมการ การเปลี่ยนแปลงทุนหรือที่อยู่จดทะเบียน การแก้ไข และการเลิกกิจการเมื่อมีข้อมูล รับลำดับเหตุการณ์โดยย่อพร้อมวันที่เผยแพร่ รายละเอียดการจดทะเบียนที่มี ลิงก์ และขอบเขตการตรวจสอบ การค้นหานี้ไม่ให้ข้อมูลงบการเงินประจำปี งบดุล รายได้ คะแนนเครดิต หนังสือรับรอง หรือประวัติทั้งหมด"
+          },
+          "tl": {
+            "subtitle": "Kumpanya sa Spain at BORME",
+            "description": "Suriin ang mga inilathalang pagbabago ng kumpanya sa Spain kasama ang orihinal na mga abiso sa BORME. Maghanap ayon sa pangalan ng kumpanya, lalawigan, at panahong hanggang pitong araw. Tingnan ang mga pagtatatag, pagtatalaga at pagbibitiw ng direktor, pagbabago sa kapital o rehistradong address, pagwawasto, at pagbubuwag kapag mayroon. Makakuha ng maikling kronolohiya na may petsa ng paglalathala, mga detalye ng rehistro, link, at saklaw. Hindi ito nagbibigay ng taunang ulat, balanse, kita, credit score, o sertipiko ng rehistro."
+          },
+          "tr-TR": {
+            "subtitle": "İspanyol şirketler ve BORME",
+            "description": "İspanya'da yayımlanan şirket değişikliklerini orijinal BORME ilanlarıyla kontrol edin. Şirket adı, il ve yedi güne kadar bir dönemle arama yapın. Mevcut olduğunda kuruluşları, yönetici atama ve istifalarını, sermaye veya kayıtlı adres değişikliklerini, düzeltmeleri ve tasfiyeleri inceleyin. Yayın tarihleri, mevcut sicil bilgileri, bağlantılar ve kapsamla birlikte özlü bir kronoloji alın. Bu sorgu yıllık hesapları, bilançoları, geliri, kredi puanlarını, sicil belgelerini veya tam şirket geçmişini sağlamaz."
+          },
+          "uk-UA": {
+            "subtitle": "Компанії Іспанії та BORME",
+            "description": "Перевіряйте опубліковані зміни компаній в Іспанії з оригінальними оголошеннями BORME. Шукайте за назвою компанії, провінцією та періодом до семи днів. Переглядайте заснування, призначення та відставки директорів, зміни капіталу чи юридичної адреси, виправлення та ліквідації, якщо вони є. Отримуйте стислу хронологію з датами публікації, наявними реєстраційними даними, посиланнями та охопленням. Цей пошук не надає річну звітність, баланси, доходи, кредитні рейтинги, витяги з реєстру чи повну історію."
+          },
+          "ur": {
+            "subtitle": "ہسپانوی کمپنیاں اور BORME",
+            "description": "اصل BORME اعلانات کے ساتھ اسپین میں شائع ہونے والی کمپنیوں کی تبدیلیاں چیک کریں۔ کمپنی کے نام، صوبے اور سات دن تک کی مدت کے لحاظ سے تلاش کریں۔ دستیاب ہونے پر قیام، ڈائریکٹرز کی تقرری و استعفے، سرمائے یا رجسٹرڈ پتے کی تبدیلیاں، تصحیحات اور تحلیل کا جائزہ لیں۔ اشاعت کی تاریخوں، دستیاب رجسٹریشن تفصیلات، لنکس اور کوریج کے ساتھ مختصر زمانی ترتیب حاصل کریں۔ یہ تلاش سالانہ حسابات، بیلنس شیٹ، آمدنی، کریڈٹ اسکور، رجسٹری سرٹیفکیٹ یا مکمل تاریخ فراہم نہیں کرتی۔"
+          },
+          "vi-VN": {
+            "subtitle": "Công ty Tây Ban Nha & BORME",
+            "description": "Kiểm tra các thay đổi doanh nghiệp được công bố tại Tây Ban Nha cùng thông báo gốc trên BORME. Tìm kiếm theo tên công ty, tỉnh và khoảng thời gian tối đa bảy ngày. Xem thông tin thành lập, bổ nhiệm và từ nhiệm giám đốc, thay đổi vốn hoặc địa chỉ đăng ký, đính chính và giải thể khi có. Nhận dòng thời gian ngắn gọn gồm ngày công bố, thông tin đăng ký hiện có, liên kết và phạm vi tra cứu. Công cụ không cung cấp báo cáo tài chính năm, bảng cân đối, doanh thu, điểm tín dụng hay giấy chứng nhận đăng ký."
+          },
+          "zh-CN": {
+            "subtitle": "西班牙公司与BORME公告",
+            "description": "结合BORME官方原始公告查询西班牙已发布的公司变更信息。可按公司名称、省份及最长七天的时间范围检索，查看设立登记、董事任免、资本或注册地址变更、更正及解散记录（如有）。返回包含发布日期、可用登记详情、官方链接与检索覆盖范围的简明时间线。本查询不提供年度财务报表、资产负债表、营收数据、信用评分、商业登记证明或完整的企业历史档案。"
+          },
+          "zh-HK": {
+            "subtitle": "西班牙公司與BORME公告",
+            "description": "結合BORME官方原始公告查詢西班牙已發佈的公司變更資訊。可按公司名稱、省份及最長七天的時間範圍檢索，查看成立登記、董事任免、資本或註冊地址變更、更正及解散紀錄（如有）。返回包含發佈日期、可用登記詳情、官方連結與覆蓋範圍的簡明時間線。本查詢不提供年度財務報表、資產負債表、營業額、信用評分、商業登記證明或完整的企業歷史檔案。"
+          },
+          "zh-TW": {
+            "subtitle": "西班牙公司與BORME公告",
+            "description": "結合BORME官方原始公告查詢西班牙已發布的公司變更資訊。可依公司名稱、省份及最長七天的期間檢索，查看設立登記、董事任免、資本或登記地址變更、更正及解散紀錄（如有）。回傳包含發布日期、可用登記明細、官方連結與涵蓋範圍的簡明時間軸。本查詢不提供年度財務報表、資產負債表、營收、信用評分、登記證明書或完整的公司歷史檔案。"
+          }
+        },
+        "release_notes": "Added full 63-language OpenAI marketplace translations across all supported locales."
       }
     }
   }
