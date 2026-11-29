@@ -1,19 +1,19 @@
 {
   "name": "borme-intelligence",
   "owner": {
-    "name": "Sami Halawa",
+    "name": "Agents AI Ltd.",
     "email": "sami@samihalawa.com"
   },
   "metadata": {
     "description": "Find Spanish company filings and published changes in Spain (empresas de España): incorporations, directors, capital, registered addresses and dissolutions from BORME notices.",
-    "version": "0.6.6"
+    "version": "0.6.8"
   },
   "plugins": [
     {
       "name": "borme-intelligence",
       "source": "./",
       "description": "Find Spanish company filings and published changes in Spain (empresas de España): incorporations, directors, capital, registered addresses and dissolutions from BORME notices.",
-      "version": "0.6.6"
+      "version": "0.6.8"
     }
   ]
 }

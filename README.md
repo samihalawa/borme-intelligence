@@ -2,7 +2,7 @@
 
 Find Spanish company filings and published changes in Spain (empresas de España): incorporations, directors, capital, registered addresses and dissolutions from BORME notices.
 
-**Versión 0.6.6 · Conector MCP alojado e instrucciones complementarias · Sami Halawa · MIT**
+**Versión 0.6.8 · Conector MCP alojado e instrucciones complementarias · Agents AI Ltd. · MIT**
 
 ## Instalación y uso
 

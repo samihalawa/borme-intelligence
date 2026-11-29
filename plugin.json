@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "author": {
     "email": "sami@samihalawa.com",
-    "name": "Sami Halawa"
+    "name": "Agents AI Ltd."
   },
   "description": "Find Spanish company filings and published changes in Spain (empresas de España): incorporations, directors, capital, registered addresses and dissolutions from BORME notices.",
   "extensions": {
@@ -16,7 +16,7 @@
           "Find company notices for IBERDROLA in Bizkaia over the last seven days.",
           "Busca NEMENTIUM TECHNOLOGIES en el BORME de Madrid del 20 de octubre de 2026 y resume los anuncios."
         ],
-        "developerName": "Sami Halawa",
+        "developerName": "Agents AI Ltd.",
         "displayName": "Spain Companies",
         "logo": "./assets/logo.png",
         "longDescription": "Check published company changes in Spain (España) with the original BORME notices. Search a company name, province and period of up to seven days. Review incorporations, director appointments and resignations, capital or registered-address changes, corrections and dissolutions when present. Receive a concise chronology with publication dates, available registration details, links and coverage. This lookup does not provide annual accounts, balance sheets, revenue, credit scores, registry certificates or a complete company history.",
@@ -359,7 +359,7 @@
   ],
   "license": "MIT",
   "name": "borme-intelligence",
-  "version": "0.6.7",
+  "version": "0.6.8",
   "homepage": "https://aiplugins.megawebs.com/plugins/borme-intelligence",
   "repository": "https://github.com/samihalawa/borme-intelligence"
 }
